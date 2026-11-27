@@ -68,6 +68,10 @@ _Presented at Onzième Conférence Évaluation des Politiques Publiques_
 ## Work in Progress
 
 <span style="color:#b0c4b1; font-size:1.2em;">**From Carbon Pricing to Green Innovation: The Firm-Level Transmission of Carbon Policy Shocks**</span><br>
+
+---
+
+<span style="color:#b0c4b1; font-size:1.2em;">**Greening the Frontier: Climate Policy and High-Quality Innovation**</span><br>
 <em class="paper-links">
   with Lucas Arden and Ambre Kutten
 </em>
