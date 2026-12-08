@@ -17,7 +17,9 @@ redirect_from:
   class="about-photo">
 <div class="about-intro__text" markdown="1">
 
-I am a Graduate Programme participant in the Monetary Analysis Division of the Directorate General Monetary Policy at the European Central Bank and a PhD candidate in Economics at the European University Institute. My supervisors are <span class="paper-links">
+I am a Graduate Programme participant in the Monetary Analysis Division of the Directorate General Monetary Policy at the European Central Bank.
+
+I hold a PhD in Economics from the European University Institute under the supervision of <span class="paper-links">
   <a href="https://alexandermonge.com/about-me/">Alexander Monge-Naranjo</a>
 </span> and <span class="paper-links">
   <a href="https://sites.google.com/site/giancarlocorsetti/">Giancarlo Corsetti</a>
