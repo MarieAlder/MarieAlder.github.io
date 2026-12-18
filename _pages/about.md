@@ -8,9 +8,6 @@ classes: about
 redirect_from:
   - /about/
   - /about.html
-  - /research/
-  - /policy/
-  - /teaching/
   - /resume
 ---
 
@@ -36,13 +33,11 @@ _All views expressed on this site are my own and do not necessarily reflect the 
 </div>
 </div>
 
----
-
 ## Research
 
 ### Working Papers
 
-<span style="color:#b0c4b1; font-size:1.2em;">**Corporate Debt Structure and Heterogeneous Monetary Policy Transmission**</span><br>
+<span class="paper-title">**Corporate Debt Structure and Heterogeneous Monetary Policy Transmission**</span><br>
 <em class="paper-links">
   with
   <a href="https://sites.google.com/site/ntcoimbra/home">Nuno Coimbra</a>
@@ -68,10 +63,11 @@ _All views expressed on this site are my own and do not necessarily reflect the 
 
 
 _Presented at EABCN Conference: New Challenges in Monetary Economics 2024 (poster), JIE Summer School 2024 (poster), Workshop on New insights from financial statements 2024, 3rd XAmsterdam Macroeconomic Workshop._
+{: .presented}
 
 ---
 
-<span style="color:#b0c4b1; font-size:1.2em;">**From Free to Fee: How Emission Permit Allocation Affects Firms**</span><br>
+<span class="paper-title">**From Free to Fee: How Emission Permit Allocation Affects Firms**</span><br>
 <em class="paper-links">
   with
   <a href="https://franzeva.github.io/">Eva Franzmeyer</a>
@@ -94,25 +90,27 @@ _Presented at EABCN Conference: New Challenges in Monetary Economics 2024 (poste
 
 
 _Presented at Onzième Conférence Évaluation des Politiques Publiques_
+{: .presented}
 
 ---
 
 ### Work in Progress
 
-<span style="color:#b0c4b1; font-size:1.2em;">**From Carbon Pricing to Green Innovation: The Firm-Level Transmission of Carbon Policy Shocks**</span><br>
+<span class="paper-title">**From Carbon Pricing to Green Innovation: The Firm-Level Transmission of Carbon Policy Shocks**</span><br>
 
 ---
 
-<span style="color:#b0c4b1; font-size:1.2em;">**Greening the Frontier: Climate Policy and High-Quality Innovation**</span><br>
+<span class="paper-title">**Greening the Frontier: Climate Policy and High-Quality Innovation**</span><br>
 <em class="paper-links">
   with Lucas Arden and Ambre Kutten
 </em>
 
 _Presented at JIE Summer School 2026 (poster)_
+{: .presented}
 
 ---
 
-<span style="color:#b0c4b1; font-size:1.2em;">**Monetary Policy, Firm States, and Investment Dynamics in the Euro Area**</span><br>
+<span class="paper-title">**Monetary Policy, Firm States, and Investment Dynamics in the Euro Area**</span><br>
 <em class="paper-links">
   with Yuri Filippone,
   <a href="https://sites.google.com/view/susanaparraga">Susana Parraga Rodriguez</a>
@@ -123,7 +121,7 @@ _Presented at JIE Summer School 2026 (poster)_
 
 ## Policy
 
-<span style="color:#b0c4b1; font-size:1.2em;">**How tariffs threaten business dynamism, productivity and growth**</span><br>
+<span class="paper-title">**How tariffs threaten business dynamism, productivity and growth**</span><br>
 <em class="paper-links">
   with
   <a href="https://sites.google.com/view/susanaparraga/home">Susana Parraga Rodriguez</a>

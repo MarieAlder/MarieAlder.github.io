@@ -109,6 +109,108 @@ h2 {
 }
 
 /* ===============================
+   Page chrome
+   =============================== */
+
+/* The page background is $background-color in _variables.scss, which also
+   drives .greedy-nav, so the nav bar follows it automatically. The theme's
+   masthead rule separates them with #f2f3f3, which is lighter than the new
+   background and so reads as a pale stripe; a faint dark line works on any
+   tint. */
+.masthead {
+  border-bottom-color: rgba(0, 0, 0, .07);
+}
+
+/* ===============================
+   Research / Policy / Teaching entries
+   =============================== */
+
+/* Paper titles. The old inline colour (#b0c4b1) sat at 1.85:1 against white,
+   below the 3:1 minimum, which made the title the least readable part of each
+   entry. Hierarchy now comes from size and weight rather than colour. */
+.paper-title {
+  color: #33403a;
+  font-size: 1.15em;
+  font-weight: 700;
+  line-height: 1.35;
+  display: inline-block;
+  margin-bottom: .15em;
+}
+
+/* Section headings carry the weight; sub-headings step down to a quiet label
+   instead of competing with them. */
+.page__content h2 {
+  margin-top: 2.6em;
+  margin-bottom: .8em;
+  padding-bottom: .25em;
+  border-bottom: 2px solid #dfe5e0;
+  font-size: 1.75em;
+}
+
+.page__content h3 {
+  margin-top: 2em;
+  margin-bottom: 1em;
+  font-size: .82em;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: #5f6b62;
+}
+
+/* Entries are separated mostly by space; the rule is a faint marker, not a line. */
+.page__content hr {
+  border: 0;
+  border-top: 1px solid #ebefec;
+  margin: 2.1em 0;
+}
+
+/* The abstract toggle should read as a control. The default disclosure
+   triangle is replaced because `display: inline-block` suppresses it. */
+details.Abstract > summary {
+  cursor: pointer;
+  display: inline-block;
+  font-size: .9em;
+  color: #55645b;
+  padding: .15em 0;
+  list-style: none;
+}
+
+details.Abstract > summary::-webkit-details-marker {
+  display: none;
+}
+
+details.Abstract > summary::before {
+  content: "\25B8";
+  display: inline-block;
+  width: 1em;
+  transition: transform .15s ease;
+}
+
+details.Abstract[open] > summary::before {
+  transform: rotate(90deg);
+}
+
+details.Abstract > summary:hover {
+  text-decoration: underline;
+}
+
+details.Abstract p {
+  max-width: 46em;
+  margin-top: .6em;
+  padding-left: 1em;
+  border-left: 2px solid #e8ece9;
+  color: #4a5550;
+}
+
+/* Venue and presentation notes sit quietly below each entry. The selector is
+   scoped to .page__content because the theme's own `.page__content p` rule
+   sets font-size and would otherwise win on specificity. */
+.page__content p.presented {
+  font-size: .85em;
+  color: #5f6b62;
+}
+
+/* ===============================
    Minimal author_profile sidebar
    =============================== */
    
