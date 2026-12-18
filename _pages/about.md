@@ -20,9 +20,9 @@ redirect_from:
 
 I am a Graduate Programme participant in the Monetary Analysis Division of the Directorate General Monetary Policy at the European Central Bank.
 
-I hold a PhD in Economics from the European University Institute under the supervision of <span class="paper-links">
+I hold a PhD in Economics from the European University Institute under the supervision of <span class="quiet-link">
   <a href="https://alexandermonge.com/about-me/">Alexander Monge-Naranjo</a>
-</span> and <span class="paper-links">
+</span> and <span class="quiet-link">
   <a href="https://sites.google.com/site/giancarlocorsetti/">Giancarlo Corsetti</a>
 </span>.
 
@@ -38,7 +38,7 @@ _All views expressed on this site are my own and do not necessarily reflect the 
 ### Working Papers
 
 <span class="paper-title">**Corporate Debt Structure and Heterogeneous Monetary Policy Transmission**</span><br>
-<em class="paper-links">
+<em class="paper-byline">
   with
   <a href="https://sites.google.com/site/ntcoimbra/home">Nuno Coimbra</a>
   and
@@ -46,10 +46,12 @@ _All views expressed on this site are my own and do not necessarily reflect the 
   R&R at European Economic Review 
 </em>
 
-<span class="paper-links">
-  [<a href="https://www.banque-france.fr/en/publications-and-statistics/publications/corporate-debt-structure-and-heterogeneous-monetary-policy-transmission">BdF Working Paper 933</a>]
-  [<a href="https://cepr.org/publications/dp18787">CEPR Discussion Paper 18787</a>]
-  [<a href="https://cepr.org/voxeu/columns/firms-debt-structure-matters-monetary-policy-transmission">VoxEU</a>]
+<span class="paper-sources">
+  <a href="https://www.banque-france.fr/en/publications-and-statistics/publications/corporate-debt-structure-and-heterogeneous-monetary-policy-transmission">BdF WP 933</a>
+  <span class="sep">·</span>
+  <a href="https://cepr.org/publications/dp18787">CEPR DP 18787</a>
+  <span class="sep">·</span>
+  <a href="https://cepr.org/voxeu/columns/firms-debt-structure-matters-monetary-policy-transmission">VoxEU</a>
 </span>
 
 <details class="Abstract">
@@ -68,15 +70,15 @@ _Presented at EABCN Conference: New Challenges in Monetary Economics 2024 (poste
 ---
 
 <span class="paper-title">**From Free to Fee: How Emission Permit Allocation Affects Firms**</span><br>
-<em class="paper-links">
+<em class="paper-byline">
   with
   <a href="https://franzeva.github.io/">Eva Franzmeyer</a>
   and
   <a href="https://benjaminhattemer.com/">Benjamin Hattemer</a>
 </em>
 
-<span class="paper-links">
-  [<a href="https://cadmus.eui.eu/entities/publication/75f53a0f-c815-482a-819b-1444bc6b06c1">EUI Working Paper</a>]
+<span class="paper-sources">
+  <a href="https://cadmus.eui.eu/entities/publication/75f53a0f-c815-482a-819b-1444bc6b06c1">EUI WP</a>
 </span>
 
 <details class="Abstract">
@@ -101,7 +103,7 @@ _Presented at Onzième Conférence Évaluation des Politiques Publiques_
 ---
 
 <span class="paper-title">**Greening the Frontier: Climate Policy and High-Quality Innovation**</span><br>
-<em class="paper-links">
+<em class="paper-byline">
   with Lucas Arden and Ambre Kutten
 </em>
 
@@ -111,7 +113,7 @@ _Presented at JIE Summer School 2026 (poster)_
 ---
 
 <span class="paper-title">**Monetary Policy, Firm States, and Investment Dynamics in the Euro Area**</span><br>
-<em class="paper-links">
+<em class="paper-byline">
   with Yuri Filippone,
   <a href="https://sites.google.com/view/susanaparraga">Susana Parraga Rodriguez</a>
   and Ralph Setzer
@@ -122,15 +124,15 @@ _Presented at JIE Summer School 2026 (poster)_
 ## Policy
 
 <span class="paper-title">**How tariffs threaten business dynamism, productivity and growth**</span><br>
-<em class="paper-links">
+<em class="paper-byline">
   with
   <a href="https://sites.google.com/view/susanaparraga/home">Susana Parraga Rodriguez</a>
   and
   <a href="https://www.ecb.europa.eu/pub/research/authors/profiles/paloma-lopez-garcia.fr.html">Paloma Lopez-Garcia</a>
 </em>
 
-<span class="paper-links">
-  [<a href="https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20260225~f0dae9781d.fr.html">The ECB Blog</a>]
+<span class="paper-sources">
+  <a href="https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20260225~f0dae9781d.fr.html">ECB Blog</a>
 </span>
 
 ---

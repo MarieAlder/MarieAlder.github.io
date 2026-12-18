@@ -49,14 +49,40 @@ h2 {
   color: #4a5759;
 }
 
-.paper-links a {
+/* Links inside running prose: the bio's supervisor links and each paper's
+   co-author line. Grey rather than the theme's teal, underlined as body links
+   normally are. (These three contexts previously shared one .paper-links
+   class, so a rule meant for the source list also hit the co-authors.) */
+.quiet-link a,
+.paper-byline a {
   color: #495057;
   font-weight: 500;
 }
 
-.paper-links a:hover {
+.quiet-link a:hover,
+.paper-byline a:hover {
   color: #495057;
   text-decoration: underline;
+}
+
+/* The source list under each paper -- working paper, discussion paper, VoxEU.
+   These are navigation, not prose, so the underline is held back until hover
+   and a middot carries the separation that square brackets used to.
+   Scoped to .page__content because the theme's own `.page__content a` rule
+   sets text-decoration and would otherwise win on specificity. */
+.page__content .paper-sources a {
+  color: #3f5a4c;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.page__content .paper-sources a:hover {
+  text-decoration: underline;
+}
+
+.paper-sources .sep {
+  color: #9aa79f;
+  padding: 0 .45em;
 }
 
 /* About page photo (inline, left) */

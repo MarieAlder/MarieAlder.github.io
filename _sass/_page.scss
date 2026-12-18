@@ -35,14 +35,29 @@
 
 /* sidebar.html emits nothing when author_profile and sidebar are both off,
    which leaves the content as the first child of #main. In that case there is
-   no left column to make room for. The max-width keeps the recovered space
-   from stretching body text past a readable measure. */
+   no left column to make room for.
+
+   The readable measure is enforced by #main below rather than by a max-width
+   here: a cap on .page made the content narrower than its own container, and
+   because .page is floated the slack all collected on one side -- about 200px
+   of it at a 1600px viewport. Capping the container instead keeps the column
+   centred, since #main is already margin-auto. */
 #main > .page:first-child,
 #main > .archive:first-child {
   @include breakpoint($large) {
     @include span(12 of 12);
     padding-left: 0;
-    max-width: 58em;
+  }
+}
+
+/* #main and .masthead__inner-wrap share the same geometry at every width, which
+   is what keeps the nav text aligned with the content's left edge. They must be
+   capped together or that alignment breaks. Below $x-large both stay at the
+   theme's 925px, which already centres comfortably. */
+@include breakpoint($x-large) {
+  #main,
+  .masthead__inner-wrap {
+    max-width: 1080px;
   }
 }
 
