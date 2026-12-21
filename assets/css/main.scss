@@ -138,13 +138,67 @@ h2 {
    Page chrome
    =============================== */
 
-/* The page background is $background-color in _variables.scss, which also
-   drives .greedy-nav, so the nav bar follows it automatically. The theme's
-   masthead rule separates them with #f2f3f3, which is lighter than the new
-   background and so reads as a pale stripe; a faint dark line works on any
-   tint. */
+/* The page itself is white ($background-color). The sage is used only for the
+   banner at the top, so the nav and the introduction read as one header zone
+   and the papers below sit on plain white.
+
+   The tint goes on .masthead, which spans the viewport. .greedy-nav is capped
+   at the content width, so tinting that instead would paint only the middle
+   1080px and leave white shoulders. $background-color drives .greedy-nav, so
+   it has to be cleared explicitly. */
 .masthead {
-  border-bottom-color: rgba(0, 0, 0, .07);
+  background: #f4f8f5;
+  border-bottom-color: rgba(0, 0, 0, .06);
+}
+
+.greedy-nav {
+  background: transparent;
+}
+
+/* The banner. page__title is emitted by _layouts/about.html outside
+   .page__content, so it cannot live inside the .band--hero wrapper; instead
+   both break out to full width with the same tint and sit flush, with the
+   vertical padding split between them so they read as one block.
+
+   overflow-x is clipped on the body because 100vw counts the scrollbar on
+   platforms that reserve space for one: without it the banner is a scrollbar's
+   width wider than the viewport and the page scrolls sideways. */
+body {
+  overflow-x: clip;
+}
+
+.page__title,
+.band--hero {
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding-left: calc(50vw - 50%);
+  padding-right: calc(50vw - 50%);
+  background: #f4f8f5;
+}
+
+.page__title {
+  padding-top: 2.2rem;
+  padding-bottom: .1rem;
+  margin-bottom: 0;
+}
+
+.band--hero {
+  padding-top: 1rem;
+  padding-bottom: 3rem;
+  margin-bottom: 2.6rem;
+}
+
+.band--hero > *:last-child {
+  margin-bottom: 0;
+}
+
+/* the banner already supplies the gap above the first section */
+.page__content > h2:first-of-type {
+  margin-top: 1.4rem;
+}
+
+#main {
+  margin-top: 0;
 }
 
 /* ===============================

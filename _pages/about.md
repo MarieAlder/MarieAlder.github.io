@@ -11,6 +11,8 @@ redirect_from:
   - /resume
 ---
 
+<div class="band--hero" markdown="1">
+
 <div class="about-intro">
 <img
   src="{{ '/assets/images/profile.png' | relative_url }}"
@@ -31,6 +33,8 @@ My research interests are in Monetary Economics and Environmental Economics, wit
 _All views expressed on this site are my own and do not necessarily reflect the views of the ECB or the Eurosystem._
 
 </div>
+</div>
+
 </div>
 
 ## Research
