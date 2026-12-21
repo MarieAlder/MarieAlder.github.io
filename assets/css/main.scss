@@ -208,9 +208,12 @@ body {
 /* Paper titles. The old inline colour (#b0c4b1) sat at 1.85:1 against white,
    below the 3:1 minimum, which made the title the least readable part of each
    entry. Hierarchy now comes from size and weight rather than colour. */
+/* Lowered from 1.15em: the gap to the group heading above has two ends, and
+   with six bold titles on the page raising the heading alone would have
+   pushed it into the h2's territory instead. */
 .paper-title {
   color: #33403a;
-  font-size: 1.15em;
+  font-size: 1.05em;
   font-weight: 700;
   line-height: 1.35;
   display: inline-block;
@@ -227,14 +230,42 @@ body {
   font-size: 1.75em;
 }
 
+/* Group headings ("Working Papers", "Work in Progress", a course under
+   Teaching). These had been small uppercase labels at .82em, which put them
+   *below* the 1.15em paper titles they govern -- the parent was smaller than
+   its own children, so a new group never read as a break. They are now a
+   genuine middle level: larger than the titles, smaller than the h2 above.
+
+   The accent bar is the part that actually does the work. Size alone asks the
+   reader to judge "is this bigger?"; a mark that the paper titles never carry
+   needs no judgement. */
 .page__content h3 {
-  margin-top: 2em;
-  margin-bottom: 1em;
-  font-size: .82em;
+  margin-top: 3.6em;
+  margin-bottom: 1.1em;
+  font-size: 1.4em;
   font-weight: 700;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-  color: #5f6b62;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #33403a;
+}
+
+.page__content h3::before {
+  content: "";
+  display: block;
+  width: 2.6em;
+  height: 3px;
+  background: #5f7a66;
+  margin-bottom: .75em;
+}
+
+/* about.md separates every entry with `---`, including before a group heading,
+   so the same rule marked "next paper" and "next category". The heading now
+   carries its own accent bar, which makes that rule redundant noise.
+
+   :has() is unsupported on browsers older than ~2022; there the rule simply
+   stays visible, which is the behaviour as it was before this change. */
+.page__content hr:has(+ h3) {
+  display: none;
 }
 
 /* Entries are separated mostly by space; the rule is a faint marker, not a line. */
